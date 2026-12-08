@@ -1,0 +1,156 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #e9e2ff;
+    color: #493c65;
+}
+
+nav {
+    background: #899fba;
+    padding: 22px;
+    text-align: center;
+}
+
+nav h2 {
+    color: white;
+    letter-spacing: 2px;
+}
+
+.welcome {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.welcome h1 {
+    color: #72a99b;
+    margin-bottom: 30px;
+    font-size: 34px;
+}
+
+.details {
+    background: #9164d8;
+    color: white;
+    max-width: 850px;
+    margin: auto;
+    padding: 18px;
+    border-radius: 5px;
+    line-height: 1.8;
+}
+
+.details p {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.illustration {
+    margin: 55px auto;
+    background: #c8f0f5;
+    width: 350px;
+    height: 300px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.student {
+    font-size: 100px;
+}
+
+.illustration p {
+    font-size: 20px;
+    color: #64508b;
+    font-weight: bold;
+}
+
+/* Mark Sheet Hyperlink */
+
+.marks-link {
+    display: inline-block;
+    background: #9164d8;
+    color: white;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.marks-link:hover {
+    background: #7045b5;
+}
+
+footer {
+    background: #899fba;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+@media (max-width: 600px) {
+    .welcome h1 {
+        font-size: 26px;
+    }
+
+    .details p {
+        font-size: 15px;
+    }
+
+    .illustration {
+        width: 90%;
+    }
+}
+
+
+
+.marks-section {
+    background: #d9edff;
+    padding: 55px 15px;
+    min-height: 350px;
+    text-align: center;
+}
+
+.marks-section h2 {
+    color: #647e9e;
+    margin-bottom: 20px;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 90%;
+    max-width: 750px;
+    background: #eee3ff;
+}
+
+th, td {
+    border: 1px solid #aa83d5;
+    padding: 14px;
+    text-align: center;
+}
+
+th {
+    background: #b99bdc;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #e4d6f8;
+}
+
+@media (max-width: 600px) {
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px 4px;
+    }
+}
